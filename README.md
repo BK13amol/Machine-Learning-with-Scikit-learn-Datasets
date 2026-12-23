@@ -4,12 +4,12 @@
 
 **A structured, hands-on learning log: one dataset at a time, one justified decision at a time.**
 
-https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white
-https://img.shields.io/badge/scikit--learn-1.5%2B-F7931E?logo=scikitlearn&logoColor=white
-https://img.shields.io/badge/pandas-2.x-150458?logo=pandas&logoColor=white
-https://img.shields.io/badge/Jupyter-Notebooks-F37626?logo=jupyter&logoColor=white
-https://img.shields.io/badge/status-in%20progress-brightgreen
-https://img.shields.io/badge/license-MIT-blue
+![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-1.5%2B-F7931E?logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-2.x-150458?logo=pandas&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-F37626?logo=jupyter&logoColor=white)
+![Status](https://img.shields.io/badge/status-in%20progress-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-blue)
 
 </div>
 
