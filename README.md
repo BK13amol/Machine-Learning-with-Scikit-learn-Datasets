@@ -195,4 +195,7 @@ If you find this repository helpful, feel free to ⭐ star it!
 
 ## 📄 License
 
-This project is licensed under the LICENSE.
+This project is licensed under the MIT License.
+See the [LICENSE](LICENSE) file for details.
+
+Copyright (c) 2026 Bhushan Kumar
