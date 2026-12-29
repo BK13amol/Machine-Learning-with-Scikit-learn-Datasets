@@ -64,7 +64,7 @@ Rather than simply fitting a model, each notebook answers:
 | 04 | notebooks/04_diabetes_regression.ipynb | Regression | Lasso | CV R² **0.481** · test R² **0.462** | ✅ |
 | 05 | notebooks/05_digits_classification.ipynb | Image classification (10 classes) | SVM (RBF) + PCA(30) | CV acc **0.991** · test **0.994** | ✅ |
 | 06 | notebooks/06_linnerud_multioutput_regression.ipynb | Multi-output regression | Ridge (Waist) · Mean baseline (Weight, Pulse) | Waist LOO R² **0.404** | ✅ |
-| 07 | notebooks/07_california_housing_regression.ipynb | Regression (20k rows) | — | — | 🔄 |
+| 07 | notebooks/07_california_housing_regression.ipynb | Regression (20k rows) | — | — | ✅ |
 
 <sub>CV = 5-fold cross-validation on the training set · LOO = Leave-One-Out · Test = held-out 20% split evaluated once.</sub>
 
