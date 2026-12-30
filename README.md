@@ -102,7 +102,9 @@ ml-sklearn-datasets/
     ├── 04_diabetes_regression.ipynb
     ├── 05_digits_classification.ipynb
     ├── 06_linnerud_multioutput_regression.ipynb
-    └── 07_california_housing_regression.ipynb
+    ├── 07_california_housing_regression.ipynb
+    └── 08_olivetti_faces.ipynb
+    
 ```
 
 ---
